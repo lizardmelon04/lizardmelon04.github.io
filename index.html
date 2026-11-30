@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lizard Melon – Cozy 3D Assets for Unity</title>
+<meta name="description" content="Lizard Melon creates stylized, cozy 3D environments and props for Unity.">
+<style>
+  /* 色彩沿用 Little Nook Studio 封面：暖棕標題、鼠尾草綠點綴、淺藍灰背景 */
+  :root{--bg:#F4F1EC;--card:#FFFFFF;--title:#5E4632;--sage:#5F8063;--text:#4A4038;--muted:#8A7563;--line:#E4DDD3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--sage)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:56px 0 32px;border-bottom:1px solid var(--line)}
+  .brand{font-size:40px;font-weight:800;color:var(--title);letter-spacing:-.5px}
+  .brand span{color:var(--sage)}
+  .tag{color:var(--muted);font-size:18px;margin-top:6px}
+  nav{margin-top:20px;display:flex;gap:20px;font-weight:600}
+  nav a{text-decoration:none}
+  section{padding:48px 0}
+  h2{font-size:24px;color:var(--title);margin-bottom:20px}
+  .product{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(94,70,50,.08)}
+  .product img.hero{width:100%;display:block}
+  .pbody{padding:24px 28px 28px}
+  .pbody h3{font-size:22px;color:var(--title)}
+  .pbody .sub{color:var(--sage);font-style:italic;margin:2px 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+  .chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--muted)}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px}
+  .gallery img{width:100%;border-radius:10px;display:block}
+  .btn{display:inline-block;background:var(--sage);color:#fff;text-decoration:none;padding:10px 20px;border-radius:8px;font-weight:600}
+  .btn.disabled{background:#B9C4B5;pointer-events:none}
+  .contact{background:var(--card);border-radius:16px;padding:28px}
+  .contact p{margin-bottom:8px}
+  footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media (max-width:640px){.brand{font-size:32px}.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Lizard <span>Melon</span></div>
+    <div class="tag">Cozy little worlds for your games.</div>
+    <nav><a href="#assets">Assets</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section id="assets">
+    <h2>Assets</h2>
+    <article class="product">
+      <img class="hero" src="images/little-nook-cover.jpg" alt="Little Nook Studio cozy room overview">
+      <div class="pbody">
+        <h3>Little Nook Studio – Cozy Room Kit</h3>
+        <div class="sub">Small Worlds, Cozy Corners.</div>
+        <p>A stylized cozy studio room with furniture, desk electronics, books, plants and wall decor, all ready as Unity prefabs.</p>
+        <div class="chips">
+          <!-- TODO：上架前確認 Prefab 數量 -->
+          <span>87 prefabs</span><span>URP</span><span>Unity 2022.3+</span><span>Demo scenes</span>
+        </div>
+        <div class="gallery">
+          <img src="images/little-nook-desk.jpg" alt="Desk corner close-up">
+          <img src="images/little-nook-furniture.jpg" alt="Furniture set">
+        </div>
+        <p style="margin-top:20px">
+          <!-- TODO：上架後把 href 換成 Asset Store 商品網址，並移除 disabled -->
+          <a class="btn disabled" href="#">Coming soon on Unity Asset Store</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Lizard Melon creates stylized, cozy 3D environments and props for Unity, built with clean prefabs and URP-ready materials.</p>
+    <p style="color:var(--muted);margin-top:8px">Fun fact: say "Lizard Melon" (蜥蜴瓜) fast in Chinese and it sounds like "watermelon" (西瓜).</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact &amp; Support</h2>
+    <div class="contact">
+      <!-- TODO：換成專用客服信箱 -->
+      <p>Email: <a href="mailto:your-support-email@example.com">your-support-email@example.com</a></p>
+      <p>For support, please include the asset name, your Unity version and render pipeline.</p>
+    </div>
+  </section>
+
+  <footer>© 2026 Lizard Melon. All rights reserved.</footer>
+</div>
+</body>
+</html>
